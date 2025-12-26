@@ -34,9 +34,9 @@ function d20(){
             {value: 15, weight: 4},
             {value: 16, weight: 4},
             {value: 17, weight: 4},
-            {value: 18, weight: 4},
-            {value: 19, weight: 4},
-            {value: 20, weight: 5},
+            {value: 18, weight: 5},
+            {value: 19, weight: 5},
+            {value: 20, weight: 6},
         ];
 
         const totalWeight = weights.reduce((sum, item) => sum + item.weight, 0);
@@ -64,17 +64,17 @@ async function rolld12(){
 function d12(){
         const weights=[
             {value: 1, weight: 1},
-            {value: 2, weight: 1},
+            {value: 2, weight: 2},
             {value: 3, weight: 2},
             {value: 4, weight: 2},
-            {value: 5, weight: 2},
-            {value: 6, weight: 2},
+            {value: 5, weight: 3},
+            {value: 6, weight: 3},
             {value: 7, weight: 3},
-            {value: 8, weight: 3},
-            {value: 9, weight: 3},
-            {value: 10, weight: 4},
-            {value: 11, weight: 4},
-            {value: 12, weight: 5},
+            {value: 8, weight: 4},
+            {value: 9, weight: 4},
+            {value: 10, weight: 5},
+            {value: 11, weight: 5},
+            {value: 12, weight: 6},
         ];
 
         const totalWeight = weights.reduce((sum, item) => sum + item.weight, 0);
@@ -103,15 +103,15 @@ async function rolld10(){
 function d10(){
         const weights=[
             {value: 1, weight: 1},
-            {value: 2, weight: 1},
+            {value: 2, weight: 2},
             {value: 3, weight: 2},
-            {value: 4, weight: 2},
+            {value: 4, weight: 3},
             {value: 5, weight: 3},
-            {value: 6, weight: 3},
-            {value: 7, weight: 3},
-            {value: 8, weight: 4},
-            {value: 9, weight: 4},
-            {value: 10, weight: 5},
+            {value: 6, weight: 4},
+            {value: 7, weight: 4},
+            {value: 8, weight: 5},
+            {value: 9, weight: 5},
+            {value: 10, weight: 6},
         ];
 
         const totalWeight = weights.reduce((sum, item) => sum + item.weight, 0);
@@ -140,12 +140,12 @@ function d8(){
         const weights=[
             {value: 1, weight: 1},
             {value: 2, weight: 2},
-            {value: 3, weight: 2},
-            {value: 4, weight: 3},
-            {value: 5, weight: 3},
-            {value: 6, weight: 4},
-            {value: 7, weight: 4},
-            {value: 8, weight: 5},
+            {value: 3, weight: 3},
+            {value: 4, weight: 4},
+            {value: 5, weight: 4},
+            {value: 6, weight: 5},
+            {value: 7, weight: 5},
+            {value: 8, weight: 6},
         ];
 
         const totalWeight = weights.reduce((sum, item) => sum + item.weight, 0);
@@ -172,11 +172,11 @@ async function rolld6(){
 function d6(){
         const weights=[
             {value: 1, weight: 1},
-            {value: 2, weight: 2},
-            {value: 3, weight: 3},
-            {value: 4, weight: 4},
+            {value: 2, weight: 1},
+            {value: 3, weight: 2},
+            {value: 4, weight: 3},
             {value: 5, weight: 4},
-            {value: 6, weight: 5},
+            {value: 6, weight: 6},
         ];
 
         const totalWeight = weights.reduce((sum, item) => sum + item.weight, 0);
@@ -222,3 +222,4 @@ function d4(){
 
         return weights[weights.length - 1].value;
     }
+
