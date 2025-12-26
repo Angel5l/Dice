@@ -1,0 +1,15 @@
+body {
+    text-align: center;
+    max-height: 100%;
+    margin: auto 2em auto 2em;
+    padding: 1em 1em 18em 1em;
+    border-left: 1em solid black;
+    border-right: 1em solid black;
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 20%;
+}
